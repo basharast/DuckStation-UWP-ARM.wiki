@@ -1,3 +1,4 @@
 - [Installation](https://github.com/basharast/DuckStation-UWP-ARM/wiki/Installation)
 - [Custom Storage](https://github.com/basharast/DuckStation-UWP-ARM/wiki/Custom-Storage)
+- [TouchPad](https://github.com/basharast/DuckStation-UWP-ARM/wiki/TouchPad)
 - [GamePad](https://github.com/basharast/DuckStation-UWP-ARM/wiki/GamePad)
