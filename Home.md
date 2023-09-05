@@ -1,1 +1,2 @@
-Welcome to the DuckStation-UWP-ARM wiki!
+- [Custom Storage](https://github.com/basharast/DuckStation-UWP-ARM/wiki/Custom-Storage)
+- [GamePad](https://github.com/basharast/DuckStation-UWP-ARM/wiki/GamePad)
