@@ -1,4 +1,3 @@
-# GamePad
 It's expected that not all devices or Bluetooth GamePads to be compatible with XInput
 
 For that you have 2 options in GamePad settings to help:
