@@ -6,6 +6,13 @@ For that you have 2 options in GamePad settings to help:
 - Game.Input
 - Native Event
 
+<details>
+<summary>
+Screenshot
+</summary>
+<img src="https://github.com/basharast/DuckStation-UWP-ARM/assets/3244951/c3dd0c75-2e5f-409c-bad2-8b88c180937c">
+</details>
+
 ## Game.Input
 This will use Microsoft Game.Input events to detect connected GamePads
 
