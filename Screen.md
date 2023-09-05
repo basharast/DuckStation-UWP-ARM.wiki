@@ -9,7 +9,9 @@ The UI enhanced to support Landscape and Portrait mode,
 </details>
 
 ## Landscape
-If you prefer to use this emulator only in landscape mode in the settings first page there is option for that: `Landscape Mode`
+If you prefer to use this emulator only in landscape mode, 
+
+in the settings.. first page.. there is option for that: `Landscape Mode`
 
 when this active, the app no longer will run in Portrait mode.
 
