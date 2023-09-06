@@ -20,5 +20,7 @@ you can disable this behaviour from `GamePad` settings:
 - Actions Buttons (Sensitivity)
 - DPad Buttons (Sensitivity)
 
+usually it's not active in Portrait mode as space is a bit tight
+
 ## Customization
 I made many options to customize the touch pad, you can check them from `GamePad` setting section.
