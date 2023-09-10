@@ -17,7 +17,7 @@ Screenshot
 Timer Resolution & Overclock were exists before I just relocate them to the main tab.
 
 ## How to use those?
-There is no rules, it depends on your devices and how much the CPU can handle
+There are no rules, it depends on your devices and how much the CPU can handle
 but here some tips to help:
 
 ## Buffer Count
