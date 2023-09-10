@@ -22,7 +22,7 @@ but here some tips to help:
 
 ## Buffer Count
 - More Buffer Count can help to reduce the delays (but need good GPU)
-- It was mentioned in many places that it can increase latency (but I didn't notice that)
+- It was mentioned in many places that it will increase latency (but I didn't notice that)
 - Reduce it if you have low resources as it may increase memory usage
 
 ## FPS Limit
