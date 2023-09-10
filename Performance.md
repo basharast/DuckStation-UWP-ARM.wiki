@@ -14,7 +14,7 @@ Screenshot
 <img src="https://github.com/basharast/DuckStation-UWP-ARM/assets/3244951/eb7ab243-778c-4f8e-bd2d-9eb4608f72c4"/>
 </details>
 
-Timer Resolution & Overclock were exists before I just relocate then to the main tab.
+Timer Resolution & Overclock were exists before I just relocate them to the main tab.
 
 ## How to use those?
 There is no rules, it depends on your devices and how much the CPU can handle
