@@ -43,5 +43,5 @@ This options preferred to be on always, I noticed it has good impact on the spee
 ## Overclock
 - Unlike what you think, on old devices increasing this will get things worse
 - Reduce it to avoid heavy load and achieve good speed
-- Preferred not to be lower than 85%-90% other wise the movement will be very slow
+- Preferred not to be lower than 85%-90% otherwise the movement will be slow
 - Reducing this along the other options can help to get better performance
